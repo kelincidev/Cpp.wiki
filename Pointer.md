@@ -1,1 +1,1 @@
-tentang pointer
+pointer adalah variabel yang menyimpan alamat memori sebagai nilainya
